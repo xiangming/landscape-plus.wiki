@@ -4,7 +4,7 @@ You can edit this page to add your site to the list.
 
 ## List
 
-- **[Reqianduan]** - The demo site of Landscape+.
+- **[reqianduan]** - The demo site of Landscape+.
 
 
 [reqianduan]: http://reqianduan.com/
