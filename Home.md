@@ -7,7 +7,9 @@ You can edit this page to add your site to the list.
 - **[reqianduan]** - The demo site of Landscape+.
 - **[bawn]** - iOS开发博客
 - **[tangyumeng]** - tangyumeng's blog
+- **[novsec]** - novsec's blog
 
 [reqianduan]: http://reqianduan.com/
 [bawn]: http://bawn.github.io/    
 [tangyumeng]: http://www.tangyumeng.com
+[novsec]: http://www.novsec.com/
