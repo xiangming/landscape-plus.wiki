@@ -8,8 +8,10 @@ You can edit this page to add your site to the list.
 - **[bawn]** - iOS开发博客
 - **[tangyumeng]** - tangyumeng's blog
 - **[novsec]** - novsec's blog
+- **[joysboy]** - 小峰网络遨游记
 
 [reqianduan]: http://reqianduan.com/
 [bawn]: http://bawn.github.io/    
 [tangyumeng]: http://www.tangyumeng.com
 [novsec]: http://www.novsec.com/
+[joysboy]: http://xfeng.me/
