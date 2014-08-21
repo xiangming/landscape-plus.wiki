@@ -16,3 +16,4 @@ You can edit this page to add your site to the list.
 [tangyumeng]: http://www.tangyumeng.com
 [novsec]: http://www.novsec.com/
 [joysboy]: http://xfeng.me/
+[沉默紀]: http://silenceage.com/
