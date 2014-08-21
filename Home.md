@@ -9,6 +9,7 @@ You can edit this page to add your site to the list.
 - **[tangyumeng]** - tangyumeng's blog
 - **[novsec]** - novsec's blog
 - **[joysboy]** - 小峰网络遨游记
+- **[沉默紀]** - Silenceage
 
 [reqianduan]: http://reqianduan.com/
 [bawn]: http://bawn.github.io/    
