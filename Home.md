@@ -10,6 +10,7 @@ You can edit this page to add your site to the list.
 - **[novsec]** - novsec's blog
 - **[joysboy]** - 小峰网络遨游记
 - **[沉默紀]** - Silenceage
+- **[游走的艺术]** - Artwalk's Blog
 
 [reqianduan]: http://reqianduan.com/
 [bawn]: http://bawn.github.io/    
@@ -17,3 +18,4 @@ You can edit this page to add your site to the list.
 [novsec]: http://www.novsec.com/
 [joysboy]: http://xfeng.me/
 [沉默紀]: http://silenceage.com/
+[游走的艺术]: http://artwalk.github.io/
