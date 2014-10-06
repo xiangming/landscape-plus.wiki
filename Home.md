@@ -1,6 +1,3 @@
-针对中国大陆地区对hexo官方主题landscape进行优化。
-如果你有任何问题，欢迎 [send an issue](issues) 或者 [make a pull request](pulls).
-
 你可以修改这个wiki页面，将你的网站加入列表。
 
 ## 网站列表
