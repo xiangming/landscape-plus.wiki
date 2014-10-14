@@ -11,6 +11,7 @@
 - **[游走的艺术]** - Artwalk's Blog
 - **[Mark's Blog]** - Life and Technology
 - **[一盏灯，一部随身听，一本书。。。。。。]** - This is 洛桑扎巴's personal blog
+- **[YumeMichi's Blog]** - 随心、随想
 
 [reqianduan]: http://reqianduan.com/
 [bawn]: http://bawn.github.io/    
@@ -21,3 +22,4 @@
 [游走的艺术]: http://artwalk.github.io/
 [Mark's Blog]: http://codermango.com/
 [一盏灯，一部随身听，一本书。。。。。。]: http://lszb811.com/
+[YumeMichi's Blog]: https://dsy.im
