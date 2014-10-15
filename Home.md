@@ -12,6 +12,7 @@
 - **[Mark's Blog]** - Life and Technology
 - **[一盏灯，一部随身听，一本书。。。。。。]** - This is 洛桑扎巴's personal blog
 - **[YumeMichi's Blog]** - 随心、随想
+- **[小新技术随想]** - 技术，生活，梦想
 
 [reqianduan]: http://reqianduan.com/
 [bawn]: http://bawn.github.io/    
@@ -23,3 +24,4 @@
 [Mark's Blog]: http://codermango.com/
 [一盏灯，一部随身听，一本书。。。。。。]: http://lszb811.com/
 [YumeMichi's Blog]: https://dsy.im
+[小新技术随想]: https://litengfei.com
