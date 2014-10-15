@@ -24,4 +24,4 @@
 [Mark's Blog]: http://codermango.com/
 [一盏灯，一部随身听，一本书。。。。。。]: http://lszb811.com/
 [YumeMichi's Blog]: https://dsy.im
-[小新技术随想]: https://litengfei.com
+[小新技术随想]: http://litengfei.com
