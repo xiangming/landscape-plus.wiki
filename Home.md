@@ -18,6 +18,7 @@
 
 [reqianduan]: http://reqianduan.com/
 [bawn]: http://bawn.github.io/    
+[假唐]: http://jiatang.me
 [tangyumeng]: http://www.tangyumeng.com
 [novsec]: http://www.novsec.com/
 [joysboy]: http://xfeng.me/
@@ -27,4 +28,3 @@
 [一盏灯，一部随身听，一本书。。。。。。]: http://lszb811.com/
 [YumeMichi's Blog]: https://dsy.im
 [小新技术随想]: http://litengfei.com
-[假唐]: http://jiatang.me
