@@ -14,7 +14,7 @@
 - **[一盏灯，一部随身听，一本书。。。。。。]** - This is 洛桑扎巴's personal blog
 - **[YumeMichi's Blog]** - 随心、随想
 - **[小新技术随想]** - 技术，生活，梦想
-
+- **[N神的研究所]** - 我正在考虑在这里写点啥...
 
 [reqianduan]: http://reqianduan.com/
 [bawn]: http://bawn.github.io/    
@@ -28,3 +28,4 @@
 [一盏灯，一部随身听，一本书。。。。。。]: http://lszb811.com/
 [YumeMichi's Blog]: https://dsy.im
 [小新技术随想]: http://litengfei.com
+[N神的研究所]: http://nshen.net
