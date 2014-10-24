@@ -23,7 +23,6 @@
 [tangyumeng]: http://www.tangyumeng.com
 [novsec]: http://www.novsec.com/
 [joysboy]: http://xfeng.me/
-[沉默紀]: http://silenceage.com/
 [游走的艺术]: http://artwalk.github.io/
 [Mark's Blog]: http://codermango.com/
 [一盏灯，一部随身听，一本书。。。。。。]: http://lszb811.com/
