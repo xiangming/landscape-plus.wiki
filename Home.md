@@ -15,6 +15,7 @@
 - **[小新技术随想]** - 技术，生活，梦想
 - **[N神的研究所]** - 我正在考虑在这里写点啥...
 - **[Mcl's Space]** -MCL 的空间
+- **[Hello,world]** - 红红的个人博客
 - **[SkyCoder‘s Blog]** - SkyCoder‘s Blog
 
 [reqianduan]: http://reqianduan.com/
