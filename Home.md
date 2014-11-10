@@ -8,6 +8,7 @@
 - **[tangyumeng]** - tangyumeng's blog
 - **[novsec]** - novsec's blog
 - **[joysboy]** - 小峰网络遨游记
+- **[沉默紀]** - Silenceage
 - **[游走的艺术]** - Artwalk's Blog
 - **[Mark's Blog]** - Life and Technology
 - **[一盏灯，一部随身听，一本书。。。。。。]** - This is 洛桑扎巴's personal blog
@@ -24,6 +25,7 @@
 [tangyumeng]: http://www.tangyumeng.com
 [novsec]: http://www.novsec.com/
 [joysboy]: http://xfeng.me/
+[沉默紀]: http://silenceage.com/
 [游走的艺术]: http://artwalk.github.io/
 [Mark's Blog]: http://codermango.com/
 [一盏灯，一部随身听，一本书。。。。。。]: http://lszb811.com/
