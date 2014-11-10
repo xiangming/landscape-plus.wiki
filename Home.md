@@ -18,7 +18,7 @@
 - **[Hello,world]** - 红红的个人博客
 - **[SkyCoder‘s Blog]** - SkyCoder‘s Blog
 
-[reqianduan]: http://reqianduan.com/
+[reqianduan]: http://jasonxiang.com/landscape-plus/
 [bawn]: http://bawn.github.io/    
 [假唐]: http://jiatang.me
 [tangyumeng]: http://www.tangyumeng.com
