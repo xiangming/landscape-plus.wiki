@@ -2,6 +2,7 @@
 
 ## 网站列表
 
+- **[peng8.net]** - peng8.net 技术博客.
 - **[hexo-theme-landscape-plus]** - The demo site of Landscape-plus theme.
 - **[bawn]** - iOS开发博客
 - **[假唐]** - 个人博客
@@ -19,6 +20,7 @@
 - **[Hello,world]** - 红红的个人博客
 - **[SkyCoder‘s Blog]** - SkyCoder‘s Blog
 
+[peng8.net]:http://www.peng8.net/
 [hexo-theme-landscape-plus]: http://jasonxiang.com/landscape-plus/
 [bawn]: http://bawn.github.io/    
 [假唐]: http://jiatang.me
