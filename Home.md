@@ -2,7 +2,6 @@
 
 ## 网站列表
 
-- **[mingmings.org]** - 异类深呼吸的博客.
 - **[peng8.net]** - peng8.net 技术博客.
 - **[hexo-theme-landscape-plus]** - The demo site of Landscape-plus theme.
 - **[bawn]** - iOS开发博客
@@ -21,6 +20,7 @@
 - **[Hello,world]** - 红红的个人博客
 - **[SkyCoder‘s Blog]** - SkyCoder‘s Blog
 
+[异类深呼吸]:http://mingmings.org/
 [peng8.net]:http://www.peng8.net/
 [hexo-theme-landscape-plus]: http://jasonxiang.com/landscape-plus/
 [bawn]: http://bawn.github.io/    
