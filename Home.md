@@ -20,7 +20,6 @@
 - **[Hello,world]** - 红红的个人博客
 - **[SkyCoder‘s Blog]** - SkyCoder‘s Blog
 
-[异类深呼吸]:http://mingmings.org/
 [peng8.net]:http://www.peng8.net/
 [hexo-theme-landscape-plus]: http://jasonxiang.com/landscape-plus/
 [bawn]: http://bawn.github.io/    
