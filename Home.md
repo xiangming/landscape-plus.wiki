@@ -19,6 +19,7 @@
 - **[Mcl's Space]** -MCL 的空间
 - **[Hello,world]** - 红红的个人博客
 - **[SkyCoder‘s Blog]** - SkyCoder‘s Blog
+- **[Yilong's Blog]** - Keep It simple,small...
 
 [peng8.net]:http://www.peng8.net/
 [hexo-theme-landscape-plus]: http://jasonxiang.com/landscape-plus/
@@ -37,3 +38,4 @@
 [Mcl's Space]: http://mclspace.com
 [Hello,world]: http://lihongn.tk
 [SkyCoder‘s Blog]: http://twocucao.github.io/
+[Yilong's Blog]: http://laiyilong.github.io/
