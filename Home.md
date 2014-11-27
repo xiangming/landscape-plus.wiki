@@ -20,6 +20,7 @@
 - **[Hello,world]** - 红红的个人博客
 - **[SkyCoder‘s Blog]** - SkyCoder‘s Blog
 - **[Yilong's Blog]** - Keep It simple,small...
+- **[漠北空城]** - 做好自己
 
 [peng8.net]:http://www.peng8.net/
 [hexo-theme-landscape-plus]: http://jasonxiang.com/landscape-plus/
@@ -39,3 +40,4 @@
 [Hello,world]: http://lihongn.tk
 [SkyCoder‘s Blog]: http://twocucao.github.io/
 [Yilong's Blog]: http://laiyilong.github.io/
+[漠北空城]: http://yuechang.github.io/
