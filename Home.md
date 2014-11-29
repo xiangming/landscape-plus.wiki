@@ -21,6 +21,7 @@
 - **[SkyCoder‘s Blog]** - SkyCoder‘s Blog
 - **[Yilong's Blog]** - Keep It simple,small...
 - **[漠北空城]** - 做好自己
+- **[Just for Free]** - 自由为王, 一生只为自由的活着
 
 [peng8.net]:http://www.peng8.net/
 [hexo-theme-landscape-plus]: http://jasonxiang.com/landscape-plus/
@@ -41,3 +42,4 @@
 [SkyCoder‘s Blog]: http://twocucao.github.io/
 [Yilong's Blog]: http://laiyilong.github.io/
 [漠北空城]: http://yuechang.github.io/
+[Just for Free]: http://cifer.me
