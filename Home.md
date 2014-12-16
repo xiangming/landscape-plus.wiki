@@ -2,6 +2,7 @@
 
 ## 网站列表
 
+- **[javatmn]** - Javatmn's Blog
 - **[Rang]** - Rang
 - **[Beeder's Blog]** - Beeder's Blog
 - **[peng8.net]** - peng8.net 技术博客.
@@ -25,6 +26,7 @@
 - **[漠北空城]** - 做好自己
 - **[Just for Free]** - 自由为王, 一生只为自由的活着
 
+[javatmn]: http://javatmn.us.to/
 [Rang]: http://wurang.net/
 [Beeder's Blog]: http://beeder.me/
 [peng8.net]:http://www.peng8.net/
