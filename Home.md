@@ -1,7 +1,7 @@
 你可以修改这个wiki页面，将你的网站加入列表。
 
 ## 网站列表
-
+- **[iBenjamin]** - Ben's Blog
 - **[javatmn]** - Javatmn's Blog
 - **[Rang]** - Rang
 - **[Beeder's Blog]** - Beeder's Blog
@@ -26,6 +26,7 @@
 - **[漠北空城]** - 做好自己
 - **[Just for Free]** - 自由为王, 一生只为自由的活着
 
+[iBenjamin]: http://ibenjamin.github.io/
 [javatmn]: http://jtmnblog.us.to/
 [Rang]: http://wurang.net/
 [Beeder's Blog]: http://beeder.me/
