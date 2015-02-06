@@ -25,6 +25,7 @@
 - **[Yilong's Blog]** - Keep It simple,small...
 - **[漠北空城]** - 做好自己
 - **[Just for Free]** - 自由为王, 一生只为自由的活着
+- **[亚春的话室]** - 随心说说话
 
 [iBenjamin]: http://ibenjamin.github.io/
 [javatmn]: http://jtmnblog.us.to/
