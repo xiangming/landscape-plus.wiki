@@ -26,6 +26,8 @@
 - **[漠北空城]** - 做好自己
 - **[Just for Free]** - 自由为王, 一生只为自由的活着
 - **[亚春的话室]** - 随心说说话
+- **[Austin丶Lee]** - Insist on yourself,believe yourself,forever...
+
 
 [iBenjamin]: http://ibenjamin.github.io/
 [javatmn]: http://jtmnblog.us.to/
