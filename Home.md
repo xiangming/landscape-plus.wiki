@@ -27,6 +27,7 @@
 - **[Just for Free]** - 自由为王, 一生只为自由的活着
 - **[亚春的话室]** - 随心说说话
 - **[Austin丶Lee]** - Insist on yourself,believe yourself,forever...
+- **[小狼の日常]** - Trusty Wolf's personal blog. Powered by Wolf Network Lab.
 
 
 [iBenjamin]: http://ibenjamin.github.io/
@@ -56,3 +57,4 @@
 [南极光的专栏]: http://www.ikanfly.com/
 [亚春的话室]: http://leeethe.github.io/
 [Austin丶Lee]: http://zxcv740.github.io/
+[小狼の日常]: https://blog.trusty.wolf.moe/
