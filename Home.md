@@ -28,6 +28,7 @@
 - **[亚春的话室]** - 随心说说话
 - **[Austin丶Lee]** - Insist on yourself,believe yourself,forever...
 - **[小狼の日常]** - Trusty Wolf's personal blog. Powered by Wolf Network Lab.
+- **[大头博客]** - Just so so ....
 
 
 [iBenjamin]: http://ibenjamin.github.io/
@@ -58,3 +59,4 @@
 [亚春的话室]: http://leeethe.github.io/
 [Austin丶Lee]: http://zxcv740.github.io/
 [小狼の日常]: https://blog.trusty.wolf.moe/
+[大头博客]: http://www.lichanglin.cn/
