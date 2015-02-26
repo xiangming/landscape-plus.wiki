@@ -61,5 +61,5 @@
 [Austin丶Lee]: http://zxcv740.github.io/
 [小狼の日常]: https://blog.trusty.wolf.moe/
 [大头博客]: http://www.lichanglin.cn/
-[叶卢庆的博客]: http://ye-luqing.github.io/
+[叶卢庆的博客]: http://blogmath.org
 [来自西界的博客]: http://willydu.github.io/
