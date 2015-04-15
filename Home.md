@@ -31,6 +31,7 @@
 - **[大头博客]** - Just so so ....
 - **[叶卢庆的博客]** - 关于数学、物理、计算机，以及其它.
 - **[来自西界的博客]** 
+- **[Platypus's Blog]** - 一只OIer的Blog
 
 [iBenjamin]: http://ibenjamin.github.io/
 [javatmn]: http://jtmnblog.us.to/
@@ -63,3 +64,4 @@
 [大头博客]: http://www.lichanglin.cn/
 [叶卢庆的博客]: http://blogmath.org
 [来自西界的博客]: http://willydu.github.io/
+[Platypus's Blog]: http://platypuspro.github.io/
