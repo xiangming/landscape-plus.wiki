@@ -65,3 +65,4 @@
 [叶卢庆的博客]: http://blogmath.org
 [来自西界的博客]: http://willydu.github.io/
 [Platypus's Blog]: http://platypuspro.github.io/
+[YanOoO's Blog]: http://www.yanooo.com/
