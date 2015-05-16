@@ -33,6 +33,7 @@
 - **[叶卢庆的博客]** - 关于数学、物理、计算机，以及其它.
 - **[来自西界的博客]** 
 - **[Platypus's Blog]** - 一只OIer的Blog
+- **[HADB.ME]** - Coding Life
 
 [iBenjamin]: http://ibenjamin.github.io/
 [javatmn]: http://jtmnblog.us.to/
@@ -67,3 +68,4 @@
 [来自西界的博客]: http://willydu.github.io/
 [Platypus's Blog]: http://platypuspro.github.io/
 [YanOoO's Blog]: http://www.yanooo.com/
+[HADB.ME]: http://hadb.me/
