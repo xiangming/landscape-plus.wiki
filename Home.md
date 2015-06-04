@@ -1,7 +1,7 @@
 你可以修改这个wiki页面，将你的网站加入列表。
 
 ## 网站列表
-
+- **[Digital Dream]** - Digital Dream
 - **[iBenjamin]** - Ben's Blog
 - **[javatmn]** - Javatmn's Blog
 - **[Rang]** - Rang
@@ -35,6 +35,7 @@
 - **[Platypus's Blog]** - 一只OIer的Blog
 - **[HADB.ME]** - Coding Life
 
+[Digital Dream]: http://i.weaming.info/
 [iBenjamin]: http://ibenjamin.github.io/
 [javatmn]: http://jtmnblog.us.to/
 [Rang]: http://wurang.net/
