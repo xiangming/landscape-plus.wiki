@@ -70,3 +70,4 @@
 [Platypus's Blog]: http://platypuspro.github.io/
 [YanOoO's Blog]: http://www.yanooo.com/
 [HADB.ME]: http://hadb.me/
+[STORY]: http://story.limboshop.info
