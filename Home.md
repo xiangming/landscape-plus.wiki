@@ -34,6 +34,7 @@
 - **[来自西界的博客]** 
 - **[Platypus's Blog]** - 一只OIer的Blog
 - **[HADB.ME]** - Coding Life
+- **[石佳劼的博客]** - 爱折腾的程序猿...
 
 [Digital Dream]: http://i.weaming.info/
 [iBenjamin]: http://ibenjamin.github.io/
@@ -71,3 +72,4 @@
 [YanOoO's Blog]: http://www.yanooo.com/
 [HADB.ME]: http://hadb.me/
 [STORY]: http://story.limboshop.info
+[石佳劼的博客]: http://shijiajie.com
