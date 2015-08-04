@@ -34,7 +34,8 @@
 - **[来自西界的博客]** 
 - **[Platypus's Blog]** - 一只OIer的Blog
 - **[HADB.ME]** - Coding Life
-- **[石佳劼的博客]** - 爱折腾的程序猿...
+- **[STORY]** - IT'S WARM!
+- **[石佳劼的博客]** - 越简单越快乐，月努力越幸运
 
 [Digital Dream]: http://i.weaming.info/
 [iBenjamin]: http://ibenjamin.github.io/
