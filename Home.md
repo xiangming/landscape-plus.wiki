@@ -74,3 +74,4 @@
 [HADB.ME]: http://hadb.me/
 [STORY]: http://story.limboshop.info
 [石佳劼的博客]: http://shijiajie.com
+[菜鸟Miao的博客]: http://blog.newbmiao.com
