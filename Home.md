@@ -36,6 +36,7 @@
 - **[HADB.ME]** - Coding Life
 - **[STORY]** - IT'S WARM!
 - **[石佳劼的博客]** - 越简单越快乐，月努力越幸运
+- **[Opus Mens]** - 一个数学博客（中文）。
 
 [Digital Dream]: http://i.weaming.info/
 [iBenjamin]: http://ibenjamin.github.io/
@@ -75,3 +76,4 @@
 [STORY]: http://story.limboshop.info
 [石佳劼的博客]: http://shijiajie.com
 [菜鸟Miao的博客]: http://blog.newbmiao.com
+[Opus Mens]: http://cn.whzecomjm.com
