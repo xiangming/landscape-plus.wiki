@@ -1,6 +1,7 @@
 你可以修改这个wiki页面，将你的网站加入列表。
 
 ## 网站列表
+- **[川陀影像馆]** - 个人的纪录片资源站
 - **[Digital Dream]** - Digital Dream
 - **[iBenjamin]** - Ben's Blog
 - **[javatmn]** - Javatmn's Blog
@@ -38,6 +39,7 @@
 - **[石佳劼的博客]** - 越简单越快乐，月努力越幸运
 - **[Opus Mens]** - 一个数学博客（中文）。
 
+[川陀影像馆]: http://trantor.ga/
 [Digital Dream]: http://i.weaming.info/
 [iBenjamin]: http://ibenjamin.github.io/
 [javatmn]: http://jtmnblog.us.to/
