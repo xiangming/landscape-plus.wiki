@@ -79,3 +79,4 @@
 [菜鸟Miao的博客]: http://blog.newbmiao.com
 [Opus Mens]: http://cn.whzecomjm.com
 [Totoro97]: http://totoro97.github.io
+[Atkjest's Blog]:http://atkjest.github.io
