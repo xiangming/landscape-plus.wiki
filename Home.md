@@ -38,6 +38,8 @@
 - **[石佳劼的博客]** - 越简单越快乐，月努力越幸运
 - **[Opus Mens]** - 一个数学博客（中文）。
 - **[Totoro97]** - 某大学生博客．
+- **[liaohuming.net]** - http://liaohuming.net
+
 
 [Digital Dream]: http://i.weaming.info/
 [iBenjamin]: http://ibenjamin.github.io/
