@@ -10,7 +10,10 @@
 - **[hexo-theme-landscape-plus]** - The demo site of Landscape-plus theme.
 - **[bawn]** - iOS开发博客
 - **[假唐]** - 个人博客
-- **[tangyumeng]** - tangyumeng's blog
+- **[tangyumeng]** - tangyumeng's blog- **[Opus Mens]** - 一个数学博客（中文）。
+- **[Totoro97]** - 某大学生博客．
+- **[liaohuming.net]** - http://liaohuming.net
+
 - **[novsec]** - novsec's blog
 - **[joysboy]** - 小峰网络遨游记
 - **[沉默紀]** - Silenceage
@@ -36,10 +39,7 @@
 - **[HADB.ME]** - Coding Life
 - **[STORY]** - IT'S WARM!
 - **[石佳劼的博客]** - 越简单越快乐，月努力越幸运
-- **[Opus Mens]** - 一个数学博客（中文）。
-- **[Totoro97]** - 某大学生博客．
-- **[liaohuming.net]** - http://liaohuming.net
-
+- **[V!CKEY]** - vickey.me
 
 [Digital Dream]: http://i.weaming.info/
 [iBenjamin]: http://ibenjamin.github.io/
@@ -84,3 +84,4 @@
 [Atkjest's Blog]:http://atkjest.github.io
 [liaohuming.net]:http://liaohuming.net
 [网络幽灵]:http://www.uzero.me
+[V!CKEY]:http://vickey.me
