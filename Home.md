@@ -4,7 +4,7 @@
 - **[Digital Dream]** - Digital Dream
 - **[iBenjamin]** - Ben's Blog
 - **[javatmn]** - Javatmn's Blog
-- **[Rang]** - Rang
+- **[Rang]** - Rang's Blog
 - **[Beeder's Blog]** - Beeder's Blog
 - **[peng8.net]** - peng8.net 技术博客.
 - **[hexo-theme-landscape-plus]** - The demo site of Landscape-plus theme.
@@ -44,7 +44,7 @@
 [Digital Dream]: http://i.weaming.info/
 [iBenjamin]: http://ibenjamin.github.io/
 [javatmn]: http://jtmnblog.us.to/
-[Rang]: http://wurang.net/
+[Rang]: http://wurang.me/
 [Beeder's Blog]: http://beeder.me/
 [peng8.net]:http://www.peng8.net/
 [hexo-theme-landscape-plus]: http://jasonxiang.com/landscape-plus/
