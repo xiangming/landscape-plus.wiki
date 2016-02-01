@@ -2,6 +2,7 @@
 
 ## 网站列表
 - **[Digital Dream]** - Digital Dream
+- **[Yate Sun]** - Yate Sun
 - **[iBenjamin]** - Ben's Blog
 - **[javatmn]** - Javatmn's Blog
 - **[Rang]** - Rang's Blog
@@ -42,6 +43,7 @@
 - **[V!CKEY]** - vickey.me
 
 [Digital Dream]: http://i.weaming.info/
+[Yate Sun]: https://blog.yatesun.com
 [iBenjamin]: http://ibenjamin.github.io/
 [javatmn]: http://jtmnblog.us.to/
 [Rang]: http://wurang.me/
