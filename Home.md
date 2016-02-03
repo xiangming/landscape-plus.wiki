@@ -43,7 +43,7 @@
 - **[V!CKEY]** - vickey.me
 
 [Digital Dream]: http://i.weaming.info/
-[Yate Sun]: https://blog.yatesun.com
+[Yate Sun]: https://yatesun.com
 [iBenjamin]: http://ibenjamin.github.io/
 [javatmn]: http://jtmnblog.us.to/
 [Rang]: http://wurang.me/
