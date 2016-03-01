@@ -18,7 +18,7 @@
 - **[HADB.ME]** - Coding Life
 - **[石佳劼的博客]** - 越简单越快乐，月努力越幸运
 - **[V!CKEY]** - vickey.me
-[Zoey Zhou]: Zoeyzhou.github.io/
+[Zoey Zhou]: http://zoeyzhou.github.io
 [Digital Dream]: http://i.weaming.info/
 [Yate Sun]: https://yatesun.com
 [iBenjamin]: http://ibenjamin.github.io/
