@@ -1,7 +1,7 @@
 你可以修改这个wiki页面，将你的网站加入列表。
 
 ## 网站列表
-- **[Zoey]** - Zoey's Blog
+- **[Zoey Zhou]** - Zoey's Blog
 - **[Yate Sun]** - Yate Sun
 - **[iBenjamin]** - Ben's Blog
 - **[Rang]** - Rang's Blog
@@ -18,6 +18,7 @@
 - **[HADB.ME]** - Coding Life
 - **[石佳劼的博客]** - 越简单越快乐，月努力越幸运
 - **[V!CKEY]** - vickey.me
+
 [Zoey Zhou]: http://zoeyzhou.github.io
 [Digital Dream]: http://i.weaming.info/
 [Yate Sun]: https://yatesun.com
