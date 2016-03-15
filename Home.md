@@ -15,9 +15,11 @@
 - **[大头博客]** - Just so so ....
 - **[来自西界的博客]** 
 - **[Platypus's Blog]** - 一只OIer的Blog
+
 - **[HADB.ME]** - Coding Life
 - **[石佳劼的博客]** - 越简单越快乐，月努力越幸运
 - **[V!CKEY]** - vickey.me
+- **[HipHopCoder]** - 开源的世界，多的是分享！
 
 [Zoey Zhou]: http://zoeyzhou.github.io
 [Digital Dream]: http://i.weaming.info/
@@ -65,3 +67,4 @@
 [liaohuming.net]:http://liaohuming.net
 [网络幽灵]:http://www.uzero.me
 [V!CKEY]:http://vickey.me
+[RapCoder]:http://rapcoder.com
