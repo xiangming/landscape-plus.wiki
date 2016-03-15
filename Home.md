@@ -19,7 +19,7 @@
 - **[HADB.ME]** - Coding Life
 - **[石佳劼的博客]** - 越简单越快乐，月努力越幸运
 - **[V!CKEY]** - vickey.me
-- **[HipHopCoder]** - 开源的世界，多的是分享！
+- **[RapCoder]** - 欢迎交流，Thanks!
 
 [Zoey Zhou]: http://zoeyzhou.github.io
 [Digital Dream]: http://i.weaming.info/
