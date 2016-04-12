@@ -58,6 +58,7 @@
 [Platypus's Blog]: http://platypuspro.github.io/
 [YanOoO's Blog]: http://www.yanooo.com/
 [HADB.ME]: http://hadb.me/
+[君如玉]:http://atomsyoung.github.io
 [STORY]: http://story.limboshop.info
 [石佳劼的博客]: http://shijiajie.com
 [菜鸟Miao的博客]: http://blog.newbmiao.com
