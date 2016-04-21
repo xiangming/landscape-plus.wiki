@@ -21,6 +21,7 @@
 - **[石佳劼的博客]** - 越简单越快乐，月努力越幸运
 - **[V!CKEY]** - vickey.me
 - **[RapCoder]** - 欢迎交流，Thanks!
+- **[小小默's Blog]** - 路途遥远|勿忘初心
 [Yate Sun]: https://yatesun.com
 [Zoey Zhou]: http://zoeyzhou.github.io
 [Digital Dream]: http://i.weaming.info/
@@ -70,3 +71,4 @@
 [V!CKEY]:http://vickey.me
 [RapCoder]:http://rapcoder.com
 [在角落的一只猫]:http://violetlove.github.io
+[小小默's Blog]:http://blog.xiaoxiaomo.com
