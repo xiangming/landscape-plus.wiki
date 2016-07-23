@@ -71,6 +71,6 @@
 [网络幽灵]:http://www.uzero.me
 [V!CKEY]:http://vickey.me
 [RapCoder]:http://rapcoder.com
-[在角落的一只猫]:http://violetlove.github.io
+[在角落的一只猫]:http://crane-yuan.github.io
 [小小默's Blog]:http://blog.xiaoxiaomo.com
 [Neil Matthew]:http://blog.qdebug.site
