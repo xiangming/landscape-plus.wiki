@@ -23,6 +23,7 @@
 - **[RapCoder]** - 欢迎交流，Thanks!
 - **[小小默's Blog]** - 路途遥远|勿忘初心
 - **[Neil Matthew]** - 学学编程，练练手指;)
+[洪小东的博客]: http://abnerh.com
 [Yate Sun]: https://yatesun.com
 [Zoey Zhou]: http://zoeyzhou.github.io
 [Digital Dream]: http://i.weaming.info/
