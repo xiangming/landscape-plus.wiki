@@ -3,7 +3,7 @@
 ## 网站列表
 - **[在角落的一只猫]** - Yohann
 - **[Yate Sun]** - Yate Sun
-- **[君如玉]** - 杨启炬的博客
+- **[侠客书生]** - 杨启炬的博客
 - **[Zoey Zhou]** - Zoey's Blog
 - **[iBenjamin]** - Ben's Blog
 - **[Rang]** - Rang's Blog
@@ -61,7 +61,7 @@
 [Platypus's Blog]: http://platypuspro.github.io/
 [YanOoO's Blog]: http://www.yanooo.com/
 [HADB.ME]: http://hadb.me/
-[君如玉]:http://atomsyoung.github.io
+[侠客书生]:http://yangqiju.com
 [STORY]: http://story.limboshop.info
 [石佳劼的博客]: http://shijiajie.com
 [菜鸟Miao的博客]: http://blog.newbmiao.com
