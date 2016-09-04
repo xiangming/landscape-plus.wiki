@@ -77,3 +77,4 @@
 [小小默's Blog]:http://blog.xiaoxiaomo.com
 [Neil Matthew]:http://blog.qdebug.site
 [levy's blog]:https://levy9527.github.io
+[酒后高歌磨剑]:https://hotfireeagle.github.io/
