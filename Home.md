@@ -25,6 +25,7 @@
 - **[Neil Matthew]** - 学学编程，练练手指;)
 - **[levy's blog]** - 前端开发
 - **[酒后高歌磨剑](https://hotfireeagle.github.io/)** -前端小菜鸟
+- **[胡说博客]** - 我的学习记录，生活感悟
 [洪小东的博客]: http://abnerh.com
 [Yate Sun]: https://yatesun.com
 [Zoey Zhou]: http://zoeyzhou.github.io
@@ -78,3 +79,4 @@
 [小小默's Blog]:http://blog.xiaoxiaomo.com
 [Neil Matthew]:http://blog.qdebug.site
 [levy's blog]:https://levy9527.github.io
+[胡说博客]：http://blog.huqs92.com/
