@@ -85,4 +85,4 @@
 [胡说博客]:http://blog.huqs92.com/
 [Liao Bin Bin]:http://liaobinbin.com/
 [Drapor]:http://drapor.me/
-[杜加浩的博客|阿杜]：http://adukingc.com/
+[杜加浩的博客|阿杜]:http://adukingc.com/
