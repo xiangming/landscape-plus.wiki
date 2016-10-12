@@ -28,6 +28,7 @@
 - **[胡说博客]** - 我的学习记录，生活感悟
 - **[Liao Bin Bin]** - Forever Love ZY
 - **[Drapor]** - Witness me.
+- **[杜加浩的博客|阿杜]** - 学的越多，懂得越少.
 [洪小东的博客]: http://abnerh.com
 [Yate Sun]: https://yatesun.com
 [Zoey Zhou]: http://zoeyzhou.github.io
