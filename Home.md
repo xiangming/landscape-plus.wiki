@@ -29,6 +29,7 @@
 - **[Liao Bin Bin]** - Forever Love ZY
 - **[Drapor]** - Witness me.
 - **[阿杜]** - 杜加浩的博客——学的越多，懂得越少.
+- **[Whisper]** - 某蒟蒻的博客.
 [洪小东的博客]: http://abnerh.com
 [Yate Sun]: https://yatesun.com
 [Zoey Zhou]: http://zoeyzhou.github.io
@@ -86,3 +87,4 @@
 [Liao Bin Bin]:http://liaobinbin.com/
 [Drapor]:http://drapor.me/
 [阿杜]:http://adukingc.com/
+[Whisper]:http://wuerli.me/
