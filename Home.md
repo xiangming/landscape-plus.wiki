@@ -1,8 +1,7 @@
 你可以修改这个wiki页面，将你的网站加入列表。
 
 ## 网站列表
-- **[在角落的一只猫]** - Yohann
-- **[Yate Sun]** - Yate Sun
+- **[Yate Sun]** - Yate Sun 孙亚特
 - **[侠客书生]** - 杨启炬的博客
 - **[Zoey Zhou]** - Zoey's Blog
 - **[iBenjamin]** - Ben's Blog
