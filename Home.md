@@ -30,6 +30,7 @@
 - **[阿杜]** - 杜加浩的博客——学的越多，懂得越少.
 - **[Whisper]** - 某蒟蒻的博客.
 - **[jwz-ecust]** - Life is short, I use Python.
+- **[BFDZ]** - BFDZ的博客
 
 [洪小东的博客]: http://abnerh.com
 [Yate Sun]: https://yatesun.com
@@ -90,3 +91,4 @@
 [阿杜]:http://adukingc.com/
 [Whisper]:http://wuerli.me/
 [jwz-ecust]:https://jwz-ecust.github.io
+[BFDZ]:https://www.bfdz.ink
