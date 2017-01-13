@@ -93,4 +93,4 @@
 [Whisper]:http://wuerli.me/
 [jwz-ecust]:https://jwz-ecust.github.io
 [BFDZ]:https://www.bfdz.ink
-[Liecol's Blog]: http://bin.bloggao.com
+[Liecol's Blog]: http://bin.bloggao.cn
