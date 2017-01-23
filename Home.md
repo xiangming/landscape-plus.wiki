@@ -32,7 +32,6 @@
 - **[jwz-ecust]** - Life is short, I use Python.
 - **[BFDZ]** - BFDZ的博客
 - **[Liecol's Blog]** - liecol-晓斌的博客
-- **[FlyRush]** - Do not stop thinking
 
 [洪小东的博客]: http://abnerh.com
 [Yate Sun]: https://yatesun.com
@@ -95,4 +94,3 @@
 [jwz-ecust]:https://jwz-ecust.github.io
 [BFDZ]:https://www.bfdz.ink
 [Liecol's Blog]: http://bin.bloggao.cn
-[FlyRush]:https://zhurunshi.github.io/
