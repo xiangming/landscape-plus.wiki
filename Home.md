@@ -1,7 +1,7 @@
 你可以修改这个wiki页面，将你的网站加入列表。
 
 ## 网站列表
-- **[XuewenDing's Baidu IFE](http://ife.dingxuewen.com) - XuewenDing's Baidu IFE
+- **[XuewenDing's Baidu IFE](http://ife.dingxuewen.com)** - XuewenDing's Baidu IFE
 - **[Yate Sun]** - Yate Sun 孙亚特
 - **[侠客书生]** - 杨启炬的博客
 - **[Zoey Zhou]** - Zoey's Blog
