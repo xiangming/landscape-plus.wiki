@@ -96,3 +96,4 @@
 [BFDZ]:https://www.bfdz.ink
 [Liecol's Blog]: http://bin.bloggao.cn
 [fiftyk]: https://fiftyk.org/
+[XuewenDing's Baidu IFE]:http://ife.dingxuewen.com
