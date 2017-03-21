@@ -33,6 +33,7 @@
 - **[BFDZ]** - BFDZ的博客
 - **[Liecol's Blog]** - liecol-晓斌的博客
 - **[fiftyk]** - fiftyk的博客
+- **[Sivan]** - SiVan的博客
 
 [洪小东的博客]: http://abnerh.com
 [Yate Sun]: https://yatesun.com
@@ -96,3 +97,4 @@
 [BFDZ]:https://www.bfdz.ink
 [Liecol's Blog]: http://bin.bloggao.cn
 [fiftyk]: https://fiftyk.org/
+[SiVan]: http://www.sivan0222.cn/
