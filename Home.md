@@ -34,6 +34,7 @@
 - **[Liecol's Blog]** - liecol-晓斌的博客
 - **[fiftyk]** - fiftyk的博客
 - **[Sivan]** - SiVan的博客
+- **[菜鸟Miao]** - 菜鸟Miao的博客
 
 [洪小东的博客]: http://abnerh.com
 [Yate Sun]: https://yatesun.com
@@ -98,3 +99,4 @@
 [Liecol's Blog]: http://bin.bloggao.cn
 [fiftyk]: https://fiftyk.org/
 [SiVan]: http://www.sivan0222.cn/
+[菜鸟Miao]: http://blog.newbmiao.com/
