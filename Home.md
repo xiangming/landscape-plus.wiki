@@ -1,6 +1,7 @@
 你可以修改这个wiki页面，将你的网站加入列表。
 
 ## 网站列表
+- **[daiker]** - 某信息安全爱好者博客
 - **[Yate Sun]** - Yate Sun 孙亚特
 - **[侠客书生]** - 杨启炬的博客
 - **[Zoey Zhou]** - Zoey's Blog
@@ -38,6 +39,7 @@
 - **[宋某人c]** - blog
 - **[天台]** - 你发现了一只天台
 
+[daiker]: https://www.daikersec.com
 [洪小东的博客]: http://abnerh.com
 [Yate Sun]: https://yatesun.com
 [Zoey Zhou]: http://zoeyzhou.github.io
