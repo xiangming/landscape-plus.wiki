@@ -1,6 +1,7 @@
 你可以修改这个wiki页面，将你的网站加入列表。
+- **[hexo-theme-landscape-plus]** - The demo site of Landscape-plus theme.
 ## 网站列表
-- **[[Odeinjul](http://odeinjul.ooo/)]** - 一个蒟蒻的OIer的个人博客
+- **[Odeinjul](http://odeinjul.ooo/)** - 一个蒟蒻的OIer的个人博客
 - **[daiker]** - 某信息安全爱好者博客
 - **[Yate Sun]** - Yate Sun 孙亚特
 - **[侠客书生]** - 杨启炬的博客
@@ -8,7 +9,6 @@
 - **[iBenjamin]** - Ben's Blog
 - **[Rang]** - Rang's Blog
 - **[peng8.net]** - peng8.net 技术博客.
-- **[hexo-theme-landscape-plus]** - The demo site of Landscape-plus theme.
 - **[bawn]** - iOS开发博客
 - **[Totoro97]** - 某大学生博客．
 - **[joysboy]** - 小峰网络遨游记
