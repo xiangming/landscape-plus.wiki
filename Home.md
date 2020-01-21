@@ -38,6 +38,7 @@
 - **[菜鸟Miao]** - 菜鸟Miao的博客
 - **[宋某人c]** - blog
 - **[天台]** - 你发现了一只天台
+- **[AThousandMoon]** - 同为蒟蒻 OIer
 
 [daiker]: https://www.daikersec.com
 [洪小东的博客]: http://abnerh.com
@@ -106,3 +107,4 @@
 [菜鸟Miao]: http://blog.newbmiao.com/
 [宋某人c]:https://syaving.github.io/
 [天台]:http://blog.terracecn.cn/
+[AThousandMoon]:https://athousandmoon.github.io/
