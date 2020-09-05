@@ -4,7 +4,6 @@
 - **[Odeinjul](http://odeinjul.github.io/)** - 一个蒟蒻的OIer的个人博客
 - **[daiker]** - 某信息安全爱好者博客
 - **[Yate Sun]** - Yate Sun 孙亚特
-- **[侠客书生]** - 杨启炬的博客
 - **[Zoey Zhou]** - Zoey's Blog
 - **[iBenjamin]** - Ben's Blog
 - **[Rang]** - Rang's Blog
